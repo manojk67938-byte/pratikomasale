@@ -1,1 +1,1 @@
-# pratikomasale
+# snsp-school-website
